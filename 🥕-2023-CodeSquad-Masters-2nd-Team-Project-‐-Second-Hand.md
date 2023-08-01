@@ -1,26 +1,13 @@
-# ✨ 배포 중인 도메인
+# 📚 기술 스택
 
-https://guardiansofthecodesquad.site/
-
-## 👉 소개
-
-2023 코드스쿼드 마스터즈 코스 과정 중 2차 팀 프로젝트로 진행된 `Second Hand` 기술 Stack Wiki입니다.
-
-주제: `중고 물품 거래 애플리케이션`
-
-공식 진행 기간: `2023.06.05 ~ 2023.06.30`
-
-추가 진행 기간: `2023.07.10 ~ 2023.08.01`
-
-## 📚 Stacks
-
-### ✔️ FrontEnd
+## ✔️ FrontEnd
 
 <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white">
 <img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+<img src="https://img.shields.io/badge/react-0088CC?style=for-the-badge&logo=react&logoColor=white">
 
-### ✔️ BackEnd
+## ✔️ BackEnd
 
 <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
 <img src="https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
