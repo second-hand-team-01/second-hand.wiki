@@ -1,3 +1,7 @@
+# ✨ 배포 중인 도메인
+
+https://guardiansofthecodesquad.site/
+
 ## 👉 소개
 
 2023 코드스쿼드 마스터즈 코스 과정 중 2차 팀 프로젝트로 진행된 `Second Hand` 기술 Stack Wiki입니다.
