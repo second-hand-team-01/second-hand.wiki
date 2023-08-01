@@ -1,4 +1,4 @@
-# 📚 기술 스택
+# 📚 Stacks
 
 ## ✔️ FrontEnd
 
@@ -16,3 +16,13 @@
 <img src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 <img src="https://img.shields.io/badge/gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white">
+
+### ✏️ FrontEnd Details
+
+### ✏️ BackEnd Details
+#### <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
+Java를 사용하여 개발했습니다.
+#### <img src="https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
+프레임워크는 Spring Boot를 사용했습니다.
+#### <img src="https://img.shields.io/badge/aws-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
+AWS의 주요 서비스들을 사용하여 배포했습니다.
