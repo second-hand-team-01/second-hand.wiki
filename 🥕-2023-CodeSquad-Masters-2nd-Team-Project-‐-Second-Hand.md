@@ -9,8 +9,8 @@
 추가 진행 기간: `2023.07.10 ~ 2023.08.01`
 
 ## 📚 Stacks
-
 ### ✔️ FrontEnd
+<img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white">
 
 ### ✔️ BackEnd
 <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
