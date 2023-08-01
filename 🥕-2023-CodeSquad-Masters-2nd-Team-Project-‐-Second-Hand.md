@@ -1,4 +1,4 @@
-#### 👉 소개
+# 👉 소개
 
 2023 코드스쿼드 마스터즈 코스 과정 중 2차 팀 프로젝트로 진행된 `Second Hand` Wiki입니다.
 
@@ -8,11 +8,11 @@
 
 추가 진행 기간: `2023.07.10 ~ 2023.08.01`
 
-#### 📚 Stacks
+# 📚 Stacks
 
-##### ✔️ FrontEnd
+### ✔️ FrontEnd
 
-##### ✔️ BackEnd
+### ✔️ BackEnd
 
 <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
 <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
