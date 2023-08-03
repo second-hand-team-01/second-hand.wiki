@@ -29,7 +29,7 @@
 * 사용자는 Elastic Load Balancer(ELB)를 통해 서비스에 접속하며, 이 연결 과정은 HTTP 프로토콜을 기반으로 진행됩니다. URI가 '/api'로 시작하는 요청은 애플리케이션 서버로 라우팅되고, 이외의 요청들은 Nginx에 의해 처리됩니다. 이는 로드 밸런싱과 리버스 프록시 역할을 동시에 수행하도록 구성되어 있습니다.
 
 ### ⚽ TroubleShooting
-빌드 시간의 증가로 인해 배포에 대한 신속한 피드백이 저해되었습니다. 
+빌드 시간의 증가로 인해 배포에 대한 빠른 피드백이 어려웠습니다. 
 이 문제를 해결하기 위해, Github Actions의 캐싱 기능을 도입하여 빌드 프로세스를 효과적으로 최적화하였습니다.
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fa5e316ff-e3c2-4a2d-a4f5-e9a05e980f82%2FUntitled.png?table=block&id=bd08b710-b2bb-45fd-a6d1-db24e6324549&spaceId=5b5162e1-fb28-420c-acae-78efb764f3c3&width=2000&userId=fc9aa8fc-2f03-4a29-91a8-ae872fb91f04&cache=v2)
