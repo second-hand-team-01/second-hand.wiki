@@ -18,7 +18,7 @@
 ### Infra & CI/CD Composite map
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F5a1a2cd3-31dc-478d-9150-8a16b1dd0835%2FGit_Re.png?table=block&id=099e99e3-26b5-4dc7-8d9d-e16678feae40&spaceId=5b5162e1-fb28-420c-acae-78efb764f3c3&width=2000&userId=fc9aa8fc-2f03-4a29-91a8-ae872fb91f04&cache=v2)
 
-### ✋🏻 Infra & CI/CD
+### ✋🏻 Detail
 * GitHub Actions는 main 브랜치로의 업로드를 감지하며, 이에 따라 웹훅이 자동으로 작동합니다.
 * 시스템은 be 패키지의 변동사항에 따른 업로드인지, fe 패키지의 변동사항에 따른 업로드인지를 분별합니다.
 * be 패키지의 변동사항이 있을 경우, 해당 패키지를 도커 이미지 파일로 빌드합니다. fe 패키지의 변동사항이 있을 경우, 이 역시 도커 이미지 파일로 빌드합니다.
@@ -28,7 +28,7 @@
 * 오토스케일링을 통해 각 서비스에는 하나의 컨테이너만이 유지되도록 관리합니다.
 * 사용자는 Nginx 컨테이너를 통해 서비스에 접속하며, 데이터는 WAS를 통해 리버스 프록시됩니다.
 
-### ⚽ Detail & TroubleShooting
+### ⚽ TroubleShooting
 Github Actions을 활용하여 캐싱 기능을 통한 빌드 프로세스 최적화를 구현했습니다. 
 <br>
 <br>
