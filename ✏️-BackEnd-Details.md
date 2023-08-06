@@ -15,7 +15,7 @@
 [Notion Link](https://puzzle-roarer-58b.notion.site/API-bc3567e01aa0482f81ad93507a6eb73c?pvs=4) 
 
 ## ♾️ Infra
-### Infra & CI/CD Composite map
+### 🗺️ Infra & CI/CD Composite map
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F5a1a2cd3-31dc-478d-9150-8a16b1dd0835%2FGit_Re.png?table=block&id=099e99e3-26b5-4dc7-8d9d-e16678feae40&spaceId=5b5162e1-fb28-420c-acae-78efb764f3c3&width=2000&userId=fc9aa8fc-2f03-4a29-91a8-ae872fb91f04&cache=v2)
 
 ### ✋🏻 Detail
