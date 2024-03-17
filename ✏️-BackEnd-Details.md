@@ -88,10 +88,14 @@ Listener rules를 활용하여 들어오는 요청 URL 패턴에 따라 특정 �
 - **개선 방안**: 호스트 포트 0 설정, ELB HTTPS 리다이렉트 및 네트워크 80 포트 사용, 로드 밸런서 설정 검토
 
 ## 📘 DB
+![ERD](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F6a47e681-bec2-463e-9588-3b55db1d0a0a%2F%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA_2023-06-15_%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE_4.51.38.png?table=block&id=89e91623-3c2e-4ef1-aadb-e5867be40ed4&spaceId=5b5162e1-fb28-420c-acae-78efb764f3c3&width=2000&userId=fc9aa8fc-2f03-4a29-91a8-ae872fb91f04&cache=v2)
+
+<!--
 ### ✋🏻 Detail
 ### ⚽ TroubleShooting
+-->
 
 ## 🌱 Project Retrospect
-[BE-로이]()    
+[BE-로이](https://rovictory.tistory.com/201)    
 [BE-고뭉남]()
 
