@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white">
 
 ## API Specification
-[Notion Link](https://puzzle-roarer-58b.notion.site/API-bc3567e01aa0482f81ad93507a6eb73c?pvs=4) 
+[Notion Link](https://lunar-count-633.notion.site/second-hand-API-d7c62ca692894ece9a27bace0a6f7a31?pvs=4) 
 
 ## ♾️ Infra
 ### 🗺️ Infra & CI/CD Composite map
